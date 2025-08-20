@@ -1,0 +1,9 @@
+{
+  "uuid": "plain-color-wallpaper@mpedrero.github.io",
+  "name": "Plain Color Wallpaper",
+  "description": "Set the desktop wallpaper to a plain color.",
+  "shell-version": [
+    "46", "47"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.plain-color-wallpaper"
+}

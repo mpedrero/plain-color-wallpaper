@@ -1,0 +1,10 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.plain-color-wallpaper"
+          path="/org/gnome/shell/extensions/plain-color-wallpaper/">
+    <key name="color" type="s">
+      <default>'#0000ff'</default>
+      <summary>Desktop background color</summary>
+      <description>Plain color to be set as a desktop background</description>
+    </key>
+  </schema>
+</schemalist>
